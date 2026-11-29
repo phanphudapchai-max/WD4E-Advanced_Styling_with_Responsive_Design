@@ -5,28 +5,25 @@ html {
 body {
     background-color: #dedede;
     color: #111111;
+    padding: 5px;
+    margin: 15px;
+    font-size: 25px;
     font-family: Arial, sans-serif;
-    margin: 0;
-    padding: 15px;
 }
 
 h1 {
     text-align: center;
-    font-size: 32px;
+    font-family: Arial, sans-serif;
+    font-size: 1.95em;
+}
+
+p {
+    text-align: center;
 }
 
 a {
     color: #000000;
-    text-decoration: none;
-    font-weight: bold;
-}
-
-p {
-    font-size: 20px;
-    line-height: 1.5;
-    text-align: center;
-    max-width: 900px;
-    margin: 15px auto;
+    text-decoration: underline;
 }
 
 .grid {
@@ -39,27 +36,26 @@ figure {
     margin: 0;
     background-color: #ffffff;
     color: #111111;
-    border: 4px solid #333333;
+    border: 5px solid #333333;
     text-align: center;
     overflow: hidden;
 }
 
 img {
     width: 100%;
-    max-height: 400px;
-    object-fit: cover;
+    height: auto;
     display: block;
 }
 
 figcaption {
-    padding: 12px 20px 18px;
-    font-size: 18px;
+    padding: 15px 15% 22px;
+    font-size: 0.85em;
     font-weight: bold;
 }
 
 footer {
     text-align: center;
-    padding: 25px 0;
+    padding: 20px 0;
 }
 
 @media screen and (min-width: 772px) {
